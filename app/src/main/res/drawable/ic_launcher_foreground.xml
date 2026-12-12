@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Minimalist corner viewfinder brackets -->
+    <path
+        android:pathData="M26,34 L26,26 L34,26"
+        android:strokeWidth="3.5"
+        android:strokeColor="#C8F26B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M74,26 L82,26 L82,34"
+        android:strokeWidth="3.5"
+        android:strokeColor="#C8F26B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M26,74 L26,82 L34,82"
+        android:strokeWidth="3.5"
+        android:strokeColor="#C8F26B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M82,74 L82,82 L74,82"
+        android:strokeWidth="3.5"
+        android:strokeColor="#C8F26B"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Outer Luminous Lime Aperture Ring -->
+    <path
+        android:pathData="M54,32 A22,22 0 1,0 54,76 A22,22 0 1,0 54,32 Z"
+        android:strokeWidth="7"
+        android:strokeColor="#C8F26B"
+        android:fillColor="#162014" />
+
+    <!-- Soft Lime Inner Pupil -->
+    <path
+        android:fillColor="#DDEFB5"
+        android:pathData="M54,45 A9,9 0 1,0 54,63 A9,9 0 1,0 54,45 Z" />
+
+    <!-- Specular White Highlight -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,47 A3,3 0 1,0 58,53 A3,3 0 1,0 58,47 Z" />
+</vector>

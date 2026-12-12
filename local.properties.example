@@ -1,0 +1,5 @@
+# Copy this file to local.properties (which is excluded in .gitignore).
+# Android Studio automatically adds sdk.dir when you open this project.
+# Add your Gemini API key below — NEVER commit local.properties to GitHub!
+
+GEMINI_API_KEY=
